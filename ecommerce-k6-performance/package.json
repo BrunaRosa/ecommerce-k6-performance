@@ -1,0 +1,11 @@
+{
+  "name": "ecommerce-k6-performance",
+  "version": "1.0.0",
+  "description": "Desafio de testes de performance com k6 na API E-commerce Performance Lab",
+  "private": true,
+  "scripts": {
+    "k6:smoke": "k6 run -e PROFILE=smoke test/k6/main.test.js",
+    "k6:full": "k6 run --out web-dashboard=export=test/k6/reports/dashboard.html test/k6/main.test.js",
+    "k6:baseline": "k6 run -e SCENARIOS=jornada_compra test/k6/main.test.js"
+  }
+}

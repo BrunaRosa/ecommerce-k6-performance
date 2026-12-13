@@ -1,0 +1,4 @@
+node_modules/
+test/k6/reports/*.json
+test/k6/reports/*.csv
+.DS_Store

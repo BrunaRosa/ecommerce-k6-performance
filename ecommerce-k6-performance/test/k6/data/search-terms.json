@@ -1,0 +1,38 @@
+[
+  {
+    "q": "notebook"
+  },
+  {
+    "q": "smartphone",
+    "minPrice": 100,
+    "maxPrice": 5000
+  },
+  {
+    "q": "headphone"
+  },
+  {
+    "q": "keyboard",
+    "minPrice": 50,
+    "maxPrice": 3000
+  },
+  {
+    "q": "monitor"
+  },
+  {
+    "q": "livro"
+  },
+  {
+    "q": "cadeira",
+    "minPrice": 200
+  },
+  {
+    "q": "camera",
+    "maxPrice": 4000
+  },
+  {
+    "q": "smart tv"
+  },
+  {
+    "q": "running shoes"
+  }
+]
